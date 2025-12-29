@@ -1,0 +1,12 @@
+# PostgreSQL Database Configuration
+# Copy this file to application.properties and fill in your credentials
+spring.datasource.url=jdbc:postgresql://localhost:5432/student_management_db
+spring.datasource.username=your_username_here
+spring.datasource.password=your_password_here
+
+# Hibernate Configuration
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+
